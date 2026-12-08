@@ -19,10 +19,13 @@ jump: You can press up arrow key or press spacebar
 <img width="1016" height="496" alt="Screenshot 2026-12-08 at 10 48 31 PM" src="https://github.com/user-attachments/assets/0ace22dd-6fba-45fe-9bd9-6afbcedc1d13" />
 
 
-
+### Challenges i faced:
+Usually everybody gets frustrated debugging a problem, in the same way i faced many errors which took me hours to slove.
 
 ## INSPIRATION:
 I am bored of playing easy parkour game so i built the very different and difficult parkour game myself>
 
+## Language:
+i used gdscript to write scripts
 
 #### Built with love and lots of efforts
