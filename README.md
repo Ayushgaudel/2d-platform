@@ -3,6 +3,7 @@
 ### ABOUT:
 This is a simple 2d game in which you have to cross many parkours, as i am a beginner, i didn't add many feature but i have added a very long 
 parkour.
+ be careful there is no checkpoint in this game so you respawn automatically in the first phase
 
 ### How to play:
 This is a simple game, following are the input method of the game:
