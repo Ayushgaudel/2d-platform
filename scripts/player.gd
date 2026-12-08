@@ -3,8 +3,10 @@ extends CharacterBody2D
 @onready var jump: AudioStreamPlayer2D = $jump
 
 
-const SPEED = 50.0
-const JUMP_VELOCITY = -700.0
+const SPEED = 80.0
+
+
+const JUMP_VELOCITY = -400.0
 
 
 func _physics_process(delta: float) -> void:
