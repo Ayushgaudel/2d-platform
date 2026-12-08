@@ -2,6 +2,9 @@
 
 [ext_resource type="PackedScene" uid="uid://bes7b0giuw105" path="res://scene/player.tscn" id="1_itxqv"]
 [ext_resource type="PackedScene" uid="uid://b6itd4akx60in" path="res://scene/level.tscn" id="2_v0l8b"]
+[ext_resource type="PackedScene" uid="uid://5bm5jmau80wy" path="res://scene/killzone.tscn" id="3_wp4xf"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_8o6yl"]
 
 [node name="main" type="Node2D" unique_id=1376283799]
 
@@ -10,8 +13,14 @@ position = Vector2(-210, 177)
 
 [node name="Camera2D" type="Camera2D" parent="player" unique_id=1631331332]
 position = Vector2(349, 375)
-zoom = Vector2(-5, -5)
+zoom = Vector2(3, 3)
 position_smoothing_enabled = true
 
 [node name="level" parent="." unique_id=445507383 instance=ExtResource("2_v0l8b")]
 position = Vector2(41, -47)
+
+[node name="killzone" parent="." unique_id=1725256593 instance=ExtResource("3_wp4xf")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="killzone" unique_id=1709223095]
+position = Vector2(190, 909)
+shape = SubResource("WorldBoundaryShape2D_8o6yl")

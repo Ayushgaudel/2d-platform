@@ -3,7 +3,7 @@ extends CharacterBody2D
 @onready var jump: AudioStreamPlayer2D = $jump
 
 
-const SPEED = 80.0
+const SPEED = 200
 
 
 const JUMP_VELOCITY = -400.0
