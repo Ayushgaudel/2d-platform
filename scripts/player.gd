@@ -69,3 +69,10 @@ func _on_killzone_body_entered(body: Node2D) -> void:
 	get_tree().reload_current_scene()
 	
 	
+	
+	
+
+	
+	
+	
+	
